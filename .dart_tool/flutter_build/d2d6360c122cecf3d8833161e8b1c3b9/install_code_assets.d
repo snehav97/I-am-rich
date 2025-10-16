@@ -1,0 +1,1 @@
+ C:\\Users\\DELL\\StudioProjects\\im_rich\\.dart_tool\\flutter_build\\d2d6360c122cecf3d8833161e8b1c3b9\\native_assets.json: 
